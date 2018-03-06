@@ -6,7 +6,6 @@ module {MODULE}-SPEC
   imports ABSTRACT-SEMANTICS
   imports VERIFICATION
 
-
 {RULES}
 
 endmodule
